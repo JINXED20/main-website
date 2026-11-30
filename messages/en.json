@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Ordex — Every order. Every carrier. One gateway.",
-    "description": "One platform connecting Syrian stores to every carrier: routing, tracking and cash on delivery."
+    "description": "One platform for Syrian stores and delivery companies: compare prices, manage shipments and track cash on delivery."
   },
   "a11y": {
     "skip": "Skip to content",
@@ -30,7 +30,7 @@
     "line1": "Every order.",
     "line2": "Every carrier.",
     "line3": "One gateway.",
-    "sub": "Ordex plugs your store into every carrier in Syria. We route, dispatch, track, and reconcile cash on delivery — while you keep selling.",
+    "sub": "Ordex brings delivery companies together in one place. Compare prices, choose the right carrier for each order, and track your shipments and cash on delivery while you keep selling.",
     "cta1": "Start shipping",
     "art": {
       "waybill": "Waybill",
@@ -45,22 +45,21 @@
       "picked": "Picked up",
       "transit": "In transit",
       "delivered": "Delivered",
-      "cod": "COD settled"
+      "cod": "COD collected"
     },
     "cta2": "Join as a carrier"
   },
   "metrics": {
     "aria": "Ordex key metrics",
-    "m1": { "value": "14", "prefix": "", "suffix": "", "label": "Governorates covered" },
-    "m2": { "value": "200", "prefix": "<", "suffix": "ms", "label": "Routing decision" },
-    "m3": { "value": "1", "prefix": "", "suffix": "", "label": "API for every carrier" },
-    "m4": { "value": "99.9", "prefix": "", "suffix": "%", "label": "Uptime target" }
+    "m2": { "value": "200", "prefix": "", "suffix": "", "label": "Max shipments per API request" },
+    "m3": { "value": "1", "prefix": "", "suffix": "", "label": "API for carriers connected to Ordex" },
+    "m4": { "value": "2", "prefix": "", "suffix": "", "label": "Languages: Arabic and English" }
   },
   "strategy": {
     "label": "The idea",
     "titleA": "We're not the trains.",
     "titleB": "We're the rails.",
-    "copy": "Carriers drive the trucks. Ordex builds the rails they run on — routing, dispatch, live tracking, and COD settlement through one clean layer between your store and every delivery company in the country.",
+    "copy": "Carriers deliver the orders. Ordex builds the rails they run on: price comparison, shipment management and COD tracking, in one layer between your store and the carriers you work with.",
     "cta": "Explore the platform"
   },
   "flows": {
@@ -68,8 +67,8 @@
     "heading": "What runs on Ordex.",
     "f1": {
       "title": "One API",
-      "tag": "Routing · Dispatch",
-      "desc": "Create a shipment in one call. Ordex picks the right carrier and returns a live tracking link."
+      "tag": "Compare · Ship",
+      "desc": "Compare prices, create a shipment with the carrier you choose, and track its status through the API."
     },
     "f2": {
       "title": "Carrier OS",
@@ -78,13 +77,13 @@
     },
     "f3": {
       "title": "Store connect",
-      "tag": "E-commerce · Social",
-      "desc": "Your online store, social storefront, or custom backend — orders flow in from wherever you sell."
+      "tag": "Store portal · CSV · API",
+      "desc": "Add orders in the store portal, import them from a CSV file, or connect your own system through the API."
     },
     "f4": {
       "title": "Tracking + COD",
-      "tag": "Customers · Settlement",
-      "desc": "Live tracking for your customers. Reconciled cash-on-delivery settlements for you."
+      "tag": "Status · COD",
+      "desc": "Track your shipments, and see which cash-on-delivery amounts are collected or pending."
     }
   },
   "audience": {
@@ -93,11 +92,11 @@
     "headingB": "selling anywhere.",
     "a1": {
       "title": "Instagram shops",
-      "desc": "Forward an order from your DMs. Ordex routes it, creates tracking, and keeps your customer updated."
+      "desc": "Enter an order from your DMs in the store portal, compare prices, choose a carrier, and track the order."
     },
     "a2": {
       "title": "Physical retailers",
-      "desc": "Sell in-store and deliver same-day with pickup scheduling, labels, and zone-based carrier selection."
+      "desc": "Sell in-store, compare the carriers that cover your customer's address, then set a preferred delivery time and print the label."
     },
     "a3": {
       "title": "E-commerce platforms",
@@ -105,71 +104,17 @@
     },
     "a4": {
       "title": "Enterprise B2B",
-      "desc": "Bulk dispatch, signed delivery, custom SLAs, COD reconciliation, and dedicated routing logic."
+      "desc": "Bulk shipment creation, reports, API integration, and COD tracking."
     }
   },
   "api": {
     "label": "Developers",
-    "heading": "Ship in one call.",
-    "sub": "A clean REST API with webhooks. Sandbox keys in minutes, not meetings.",
-    "comment1": "Create a delivery in one call",
-    "comment2": "Routed to the right carrier in under 200ms",
+    "heading": "Compare. Choose. Ship.",
+    "sub": "A REST API with webhooks. Orders made with TEST keys are never sent to carriers.",
+    "comment1": "Compare your carriers' prices",
+    "comment2": "Book the carrier you chose",
     "cta": "Request API access",
-    "codeLabel": "Ordex API code example: create a delivery in one call",
-    "dash": {
-      "title": "Today's orders",
-      "live": "Live",
-      "rows": {
-        "r1": { "id": "#ORD-49102", "store": "Sham Store", "route": "Damascus → Aleppo", "status": "Delivered" },
-        "r2": { "id": "#ORD-49101", "store": "Aleppo Coffee", "route": "Aleppo → Latakia", "status": "In transit" },
-        "r3": { "id": "#ORD-49100", "store": "Noor Bakery", "route": "Homs → Damascus", "status": "In transit" },
-        "r4": { "id": "#ORD-49099", "store": "Damascus Digital", "route": "Damascus → Tartus", "status": "Pickup" }
-      }
-    }
-  },
-  "pricing": {
-    "label": "Pricing",
-    "headingA": "Pay per delivery.",
-    "headingB": "No setup fee.",
-    "perDelivery": "SYP / delivery",
-    "custom": "Custom",
-    "quote": "per quote",
-    "featured": "Most popular",
-    "t1": {
-      "tier": "Starter",
-      "title": "For Instagram shops",
-      "price": "800",
-      "features": {
-        "1": "Up to 100 orders / month",
-        "2": "Forward-from-DM workflow",
-        "3": "Tracking links for customers",
-        "4": "Web dashboard"
-      },
-      "cta": "Start free"
-    },
-    "t2": {
-      "tier": "Growth",
-      "title": "For real stores",
-      "price": "600",
-      "features": {
-        "1": "Unlimited orders",
-        "2": "Full API + webhooks",
-        "3": "Salla, Zid, Shopify, WooCommerce",
-        "4": "COD reconciliation"
-      },
-      "cta": "Get API key"
-    },
-    "t3": {
-      "tier": "Enterprise",
-      "title": "For B2B scale",
-      "features": {
-        "1": "Custom SLAs by zone",
-        "2": "Dedicated routing rules",
-        "3": "Bulk dispatch API",
-        "4": "White-label tracking"
-      },
-      "cta": "Book a demo"
-    }
+    "codeLabel": "Ordex API example: compare prices, then create a delivery with the carrier you choose"
   },
   "start": {
     "label": "Get started",
@@ -233,15 +178,15 @@
     "label": "FAQ",
     "heading": "The honest questions.",
     "q1": "How is Ordex different from using carriers directly?",
-    "a1": "One contract, one API, one dashboard for every order — instead of stitching together separate carrier portals, spreadsheets, and phone calls.",
+    "a1": "One dashboard and one integration to compare carrier prices, choose a carrier and track every order, instead of juggling separate carrier portals, spreadsheets and phone calls.",
     "q2": "Do you cover all of Syria?",
-    "a2": "Coverage grows with our carrier network — for every destination, routing picks the fastest, cheapest, or closest available carrier.",
+    "a2": "Coverage depends on the carrier. You see the carriers available for your address with their prices, and you choose. If you don't choose, the order goes to your default carrier. If your default can't take it, it may go to the cheapest of your active carriers with a price for it.",
     "q3": "How does cash on delivery work?",
-    "a3": "Ordex aggregates carrier settlements into one wallet with daily ledger entries and reconciliation views — any mismatch is flagged for review.",
+    "a3": "The carrier collects the cash from your customer if it supports cash on delivery. You see what is collected and what is pending for each order in the store portal.",
     "q4": "Is this too much for a small shop?",
     "a4": "No. Ordex works for a one-person Instagram shop — no website and no engineering team needed.",
     "q5": "Can a carrier without any software join?",
-    "a5": "Yes. Ordex Carrier OS gives them a driver app, dispatch board, GPS tracking, and COD tools for free — in exchange for carrying merchant orders routed through Ordex."
+    "a5": "Yes. Ordex Carrier OS gives them a driver app, dispatch board, GPS tracking, and COD tools for free, in exchange for delivering merchant orders that come through Ordex."
   },
   "footer": {
     "big": "Start shipping <mark>tonight</mark>",
@@ -253,7 +198,7 @@
       "phone": "+963 964 606 440"
     },
     "city": "Damascus, Syria",
-    "tagline": "Orders, expertly routed.",
+    "tagline": "Your orders, on the right track.",
     "linksLabel": "Site",
     "contactLabel": "Contact",
     "backToTop": "Back to top",

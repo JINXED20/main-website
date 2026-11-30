@@ -39,31 +39,21 @@ function CodeCard({
       <pre className="font-mono">
         <code>
           <span className={C.com}>{'// '}{comment1}</span>{'\n'}
-          <span className={C.kw}>const</span> order = <span className={C.kw}>await</span>{' '}
-          ordex.orders.<span className={C.prop}>create</span>
-          <span className={C.punc}>{'({'}</span>{'\n'}
-          {'  '}<span className={C.prop}>store_id</span>
-          <span className={C.punc}>:</span> <span className={C.str}>&quot;sham-store&quot;</span>
-          <span className={C.punc}>,</span>{'\n'}
-          {'  '}<span className={C.prop}>pickup</span>
-          <span className={C.punc}>:</span> <span className={C.str}>&quot;Damascus · Old City&quot;</span>
-          <span className={C.punc}>,</span>{'\n'}
-          {'  '}<span className={C.prop}>dropoff</span>
-          <span className={C.punc}>:</span> <span className={C.str}>&quot;Aleppo · Sulaymaniyah&quot;</span>
-          <span className={C.punc}>,</span>{'\n'}
-          {'  '}<span className={C.prop}>cod_amount</span>
-          <span className={C.punc}>:</span> <span className={C.kw}>450000</span>
-          <span className={C.punc}>,</span>{'\n'}
-          {'  '}<span className={C.prop}>customer</span>
-          <span className={C.punc}>{': { '}</span>
-          <span className={C.prop}>phone</span>
-          <span className={C.punc}>:</span> <span className={C.str}>&quot;+963 9XX XXX XXX&quot;</span>
-          <span className={C.punc}>{' }'}</span>{'\n'}
-          <span className={C.punc}>{'});'}</span>{'\n\n'}
+          <span className={C.kw}>POST</span> /api/v1/pricing/quotes{'\n'}
+          <span className={C.punc}>{'{'}</span>{'\n'}
+          {'  '}<span className={C.prop}>&quot;pickupCoordinates&quot;</span><span className={C.punc}>:</span> <span className={C.punc}>{'{ … }'}</span><span className={C.punc}>,</span>{'\n'}
+          {'  '}<span className={C.prop}>&quot;deliveryCoordinates&quot;</span><span className={C.punc}>:</span> <span className={C.punc}>{'{ … }'}</span><span className={C.punc}>,</span>{'\n'}
+          {'  '}<span className={C.prop}>&quot;codAmount&quot;</span><span className={C.punc}>:</span> <span className={C.kw}>4500</span>{'\n'}
+          <span className={C.punc}>{'}'}</span>{'\n\n'}
           <span className={C.com}>{'// '}{comment2}</span>{'\n'}
-          console.<span className={C.prop}>log</span>
-          <span className={C.punc}>(</span>order.<span className={C.prop}>tracking_url</span>
-          <span className={C.punc}>);</span>
+          <span className={C.kw}>POST</span> /api/v1/deliveries{'\n'}
+          <span className={C.punc}>{'{'}</span>{'\n'}
+          {'  '}<span className={C.prop}>&quot;pickupLocationId&quot;</span><span className={C.punc}>:</span> <span className={C.str}>&quot;…&quot;</span><span className={C.punc}>,</span>{'\n'}
+          {'  '}<span className={C.prop}>&quot;delivery&quot;</span><span className={C.punc}>:</span> <span className={C.punc}>{'{ … }'}</span><span className={C.punc}>,</span>{'\n'}
+          {'  '}<span className={C.prop}>&quot;codAmount&quot;</span><span className={C.punc}>:</span> <span className={C.kw}>4500</span><span className={C.punc}>,</span>{'\n'}
+          {'  '}<span className={C.prop}>&quot;deliveryCompanyId&quot;</span><span className={C.punc}>:</span> <span className={C.str}>&quot;…&quot;</span><span className={C.punc}>,</span>{'\n'}
+          {'  '}<span className={C.prop}>&quot;expectedTotalFee&quot;</span><span className={C.punc}>:</span> <span className={C.kw}>540</span>{'\n'}
+          <span className={C.punc}>{'}'}</span>
         </code>
       </pre>
     </div>
